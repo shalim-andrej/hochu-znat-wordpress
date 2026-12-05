@@ -1,0 +1,15 @@
+{
+  "repo": "hochu-znat-wordpress",
+  "source": "live",
+  "live_check": {
+    "url": "https://hochu-znat.site.je/",
+    "status": 200,
+    "title": "Хочу Знать — школа маленьких открытий",
+    "final_url": "https://hochu-znat.site.je/?i=1"
+  },
+  "desktop": "1440×960",
+  "mobile": "390×844",
+  "desktop_overflow": false,
+  "mobile_overflow": false,
+  "javascript_errors": []
+}
